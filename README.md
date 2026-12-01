@@ -17,6 +17,8 @@
 
 مطوّر بخلفية في علم المعلومات، أبني أدوات عملية تجعل التقنية تتكلم لغة مستخدمها. أؤمن بأن الأداة الجيدة **تشرح قبل أن تغيّر**، وبأن المستخدم العربي يستحق برمجيات تُصمَّم له من البداية، لا تُترجم له في النهاية.
 
+🤖 أُنجز أغلب عملي بمساعدة **Claude AI**: أنا أضع الفكرة وأتخذ القرار، وClaude يساعدني في كتابة الشيفرة واختبارها ونشرها.
+
 </div>
 
 ### 🧭 About me
@@ -26,6 +28,7 @@ I turn powerful-but-intimidating tools into ones people actually understand. My 
 - 🎓 Background in **Information Science**: organizing knowledge and designing systems around people
 - 🛠️ I build **AI tooling, automation pipelines and locally-run models** — and I like owning my whole stack
 - 🌍 I care about **Arabic-first UX**: real right-to-left interfaces, not translated afterthoughts
+- 🤖 Most of my work is built with the help of **Claude AI**: I bring the idea and make the calls, Claude helps me write, test and ship the code
 
 ---
 
