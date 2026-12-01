@@ -48,9 +48,9 @@ A full Arabic, right-to-left edition of Chris Titus Tech's WinUtil, plus a websi
 </td>
 <td width="38%" valign="top" align="center">
 
-<a href="https://github.com/wasv3zo-cloud/winutil-ar">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=wasv3zo-cloud&repo=winutil-ar&theme=dark&bg_color=0F1F17&title_color=22C55E&icon_color=22C55E&text_color=E5E7EB&hide_border=true" alt="WinUtil Arabic repo card" />
-</a>
+<a href="https://github.com/wasv3zo-cloud/winutil-ar"><img src="https://img.shields.io/badge/View_repository-winutil--ar-22C55E?style=for-the-badge&logo=github&logoColor=white" alt="View repository" /></a>
+
+<a href="https://wasv3zo-cloud.github.io/winutil-ar/build/"><img src="https://img.shields.io/badge/Try_it-Config_Builder-0F1F17?style=for-the-badge&logo=powershell&logoColor=22C55E" alt="Try the Config Builder" /></a>
 
 <br/>
 
