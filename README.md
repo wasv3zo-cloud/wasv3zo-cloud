@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3500&pause=900&color=22C55E&center=true&vCenter=true&width=640&lines=Hi+there+%F0%9F%91%8B;I+build+tools+that+speak+their+users'+language;AI+tooling+%C2%B7+Automation+%C2%B7+Arabic-first+software" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=900&color=22C55E&center=true&vCenter=true&width=760&lines=Hi+there+%F0%9F%91%8B;I+build+tools+that+speak+their+users'+language;AI+tooling+%C2%B7+Automation+%C2%B7+Arabic-first+software" alt="Typing intro" />
 
 **Information Science · AI tooling & automation · Arabic-first software**
 
