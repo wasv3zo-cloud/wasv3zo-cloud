@@ -5,7 +5,7 @@
 **Information Science · AI tooling & automation · Arabic-first software**
 
 <a href="https://github.com/wasv3zo-cloud/winutil-ar"><img src="https://img.shields.io/badge/Flagship-WinUtil_Arabic-22C55E?style=for-the-badge&logo=windows&logoColor=white" alt="WinUtil Arabic" /></a>
-<a href="https://wasv3zo-cloud.github.io/winutil-ar/"><img src="https://img.shields.io/badge/Live_Site-Config_Builder-0F1F17?style=for-the-badge&logo=githubpages&logoColor=22C55E" alt="Live site" /></a>
+<a href="https://winutil-ar.netlify.app/"><img src="https://img.shields.io/badge/Live_Site-Config_Builder-0F1F17?style=for-the-badge&logo=githubpages&logoColor=22C55E" alt="Live site" /></a>
 
 </div>
 
@@ -53,7 +53,7 @@ A full Arabic, right-to-left edition of Chris Titus Tech's WinUtil, plus a websi
 
 <a href="https://github.com/wasv3zo-cloud/winutil-ar"><img src="https://img.shields.io/badge/View_repository-winutil--ar-22C55E?style=for-the-badge&logo=github&logoColor=white" alt="View repository" /></a>
 
-<a href="https://wasv3zo-cloud.github.io/winutil-ar/build/"><img src="https://img.shields.io/badge/Try_it-Config_Builder-0F1F17?style=for-the-badge&logo=powershell&logoColor=22C55E" alt="Try the Config Builder" /></a>
+<a href="https://winutil-ar.netlify.app/build/"><img src="https://img.shields.io/badge/Try_it-Config_Builder-0F1F17?style=for-the-badge&logo=powershell&logoColor=22C55E" alt="Try the Config Builder" /></a>
 
 <br/>
 
@@ -117,7 +117,7 @@ Have a tool that needs to speak Arabic, a workflow begging to be automated, or a
 **Explore my repositories, star what you like, or open an issue** — feedback and contributions are welcome.
 
 <a href="https://github.com/wasv3zo-cloud"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://wasv3zo-cloud.github.io/winutil-ar/"><img src="https://img.shields.io/badge/Website-22C55E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+<a href="https://winutil-ar.netlify.app/"><img src="https://img.shields.io/badge/Website-22C55E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
 
 <sub>«الأداة الجيدة تشرح قبل أن تغيّر»</sub>
 
